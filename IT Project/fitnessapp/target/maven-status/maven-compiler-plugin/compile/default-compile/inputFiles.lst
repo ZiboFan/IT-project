@@ -1,0 +1,16 @@
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\config\SecurityConfig.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\controller\AuthController.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\controller\ExerciseController.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\controller\UserController.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\controller\WorkoutController.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\FitnessappApplication.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\model\Exercise.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\model\ExerciseLibrary.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\model\User.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\model\Workout.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\model\WorkoutSession.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\model\WorkoutSessionRequest.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\repository\ExerciseRepository.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\repository\UserRepository.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\repository\WorkoutRepository.java
+C:\Users\Administrator\Desktop\IT Project\fitnessapp\src\main\java\com\fitnessapp\repository\WorkoutSessionRepository.java
